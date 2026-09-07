@@ -77,7 +77,7 @@ export default function ContactPage() {
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-xs font-bold text-gray-700 hover:bg-gray-100 hover:border-gray-300 transition-colors"
               >
                 <Mail size={12} className="text-gray-400" />
-                contact@pphytoinsight.com
+                contact@phytoinsight.com
               </a>
             </motion.div>
 
