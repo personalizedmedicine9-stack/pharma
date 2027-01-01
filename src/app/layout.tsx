@@ -75,6 +75,10 @@ export default function RootLayout({
       >
       <AuthProvider>
         <Header />
+        <nav aria-label="Academic resources" className="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 px-4 py-3 text-sm font-semibold bg-white border-b border-gray-200 text-slate-700 print:hidden">
+          <a className="hover:underline" href="https://drmahmoudmostafa.com/" target="_blank" rel="noopener noreferrer">Dr. Mahmoud Mostafa ↗</a>
+          <a className="hover:underline" href="/academic-resources.html" target="_blank" rel="noopener noreferrer">Books &amp; Monographs ↗</a>
+        </nav>
         <div className="flex-1">
           {children}
         </div>
